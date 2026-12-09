@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>$site</title>
+<style>
+  body { font-family: Inter, Arial, sans-serif; background: #FBF7F1; color: #2A2622; margin: 0; padding: 2.5rem 1rem; }
+  main { max-width: 66rem; margin: 0 auto; }
+  h1 { font-weight: 600; margin: 0 0 0.25rem; }
+  .lead { color: #7A6F66; margin: 0 0 1rem; }
+  .tools { display: flex; gap: 10px; align-items: center; margin-bottom: 1.5rem; flex-wrap: wrap; }
+  .tools input { border: 1px solid #D8CFC4; border-radius: 8px; padding: 8px 12px; font: inherit; min-width: 220px; }
+  .tools button { border: 1px solid #D8CFC4; background: #FFFFFF; border-radius: 999px; padding: 6px 14px; font: inherit; cursor: pointer; color: #5A4F46; }
+  .tools button.on { background: #B4541E; border-color: #B4541E; color: #FFFFFF; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(270px, 1fr)); gap: 16px; }
+  .recipe { background: #FFFFFF; border: 1px solid #EAE2D8; border-radius: 14px; padding: 18px; }
+  .recipe h3 { margin: 0 0 6px; font-weight: 600; }
+  .badges { display: flex; gap: 8px; margin-bottom: 10px; }
+  .badge { font-size: 12px; font-weight: 700; background: #F4ECE3; color: #7A4A2A; border-radius: 999px; padding: 3px 9px; }
+  ul { margin: 0; padding-left: 18px; color: #5A5047; font-size: 14px; }
+  .tag { font-size: 12px; text-transform: uppercase; letter-spacing: 0.08em; color: #A08F80; }
+</style>
+</head>
+<body>
+<main>
+$body
+</main>
+<script>
+  const search = document.querySelector('#search');
+  const button = document.querySelector('#quick');
+  function apply() {
+    const term = search.value.toLowerCase();
+    const quick = button.classList.contains('on');
+    document.querySelectorAll('.recipe').forEach((card) => {
+      const matchesTerm = card.dataset.name.toLowerCase().includes(term);
+      const matchesQuick = !quick || Number(card.dataset.minutes) <= 30;
+      card.style.display = matchesTerm && matchesQuick ? '' : 'none';
+    });
+  }
+  search.oninput = apply;
+  button.onclick = () => { button.classList.toggle('on'); apply(); };
+</script>
+</body>
+</html>

@@ -1,0 +1,165 @@
+{
+  "site": "Weeknight Table",
+  "recipes": [
+    {
+      "id": "shakshuka",
+      "name": "Shakshuka",
+      "minutes": 25,
+      "serves": 2,
+      "tag": "vegetarian",
+      "calories_per_serving": 335,
+      "ingredients": [
+        {
+          "item": "eggs",
+          "calories": 210
+        },
+        {
+          "item": "canned tomatoes",
+          "calories": 90
+        },
+        {
+          "item": "olive oil",
+          "calories": 240
+        },
+        {
+          "item": "feta",
+          "calories": 130
+        }
+      ]
+    },
+    {
+      "id": "chicken-thighs",
+      "name": "Sheet-pan chicken thighs",
+      "minutes": 40,
+      "serves": 4,
+      "tag": "main",
+      "calories_per_serving": 558,
+      "ingredients": [
+        {
+          "item": "chicken thighs",
+          "calories": 1120
+        },
+        {
+          "item": "potatoes",
+          "calories": 700
+        },
+        {
+          "item": "broccoli",
+          "calories": 170
+        },
+        {
+          "item": "olive oil",
+          "calories": 240
+        }
+      ]
+    },
+    {
+      "id": "lentil-soup",
+      "name": "Lentil soup",
+      "minutes": 35,
+      "serves": 6,
+      "tag": "vegan",
+      "calories_per_serving": 270,
+      "ingredients": [
+        {
+          "item": "red lentils",
+          "calories": 1160
+        },
+        {
+          "item": "onion",
+          "calories": 60
+        },
+        {
+          "item": "carrots",
+          "calories": 100
+        },
+        {
+          "item": "vegetable stock",
+          "calories": 60
+        },
+        {
+          "item": "olive oil",
+          "calories": 240
+        }
+      ]
+    },
+    {
+      "id": "pesto-pasta",
+      "name": "Pesto pasta with peas",
+      "minutes": 20,
+      "serves": 2,
+      "tag": "vegetarian",
+      "calories_per_serving": 913,
+      "ingredients": [
+        {
+          "item": "spaghetti",
+          "calories": 840
+        },
+        {
+          "item": "green peas",
+          "calories": 230
+        },
+        {
+          "item": "pesto",
+          "calories": 540
+        },
+        {
+          "item": "parmesan",
+          "calories": 216
+        }
+      ]
+    },
+    {
+      "id": "beef-tacos",
+      "name": "Beef tacos",
+      "minutes": 30,
+      "serves": 4,
+      "tag": "main",
+      "calories_per_serving": 595,
+      "ingredients": [
+        {
+          "item": "ground beef",
+          "calories": 1280
+        },
+        {
+          "item": "tortillas",
+          "calories": 600
+        },
+        {
+          "item": "cheddar",
+          "calories": 440
+        },
+        {
+          "item": "salsa",
+          "calories": 60
+        }
+      ]
+    },
+    {
+      "id": "overnight-oats",
+      "name": "Overnight oats",
+      "minutes": 5,
+      "serves": 1,
+      "tag": "breakfast",
+      "calories_per_serving": 718,
+      "ingredients": [
+        {
+          "item": "rolled oats",
+          "calories": 300
+        },
+        {
+          "item": "milk",
+          "calories": 210
+        },
+        {
+          "item": "blueberries",
+          "calories": 80
+        },
+        {
+          "item": "honey",
+          "calories": 128
+        }
+      ]
+    }
+  ]
+}
