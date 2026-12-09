@@ -160,6 +160,32 @@
           "calories": 128
         }
       ]
+    },
+    {
+      "id": "mushroom-risotto",
+      "name": "Mushroom risotto",
+      "minutes": 40,
+      "serves": 2,
+      "tag": "vegetarian",
+      "calories_per_serving": 938,
+      "ingredients": [
+        {
+          "item": "arborio rice",
+          "calories": 1400
+        },
+        {
+          "item": "mushrooms",
+          "calories": 60
+        },
+        {
+          "item": "parmesan",
+          "calories": 216
+        },
+        {
+          "item": "butter",
+          "calories": 200
+        }
+      ]
     }
   ]
 }
